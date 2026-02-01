@@ -1,0 +1,8 @@
+pretrained_models/
+my_generated_images/
+**/__pycache__/
+*.pth
+*.ckpt
+*.png
+*.jpg
+.ipynb_checkpoints/
